@@ -1,11 +1,7 @@
-## 제목 
-여기는 본문
+## 22/02/24
+처음 시작하는 프로그래밍
 
-
-* 리스트 1
-* 리스트 2
-
-> 여기는 인용문 입니다.
+제일 기초인 hello world 만들기
 
 ```
 public class Helloworld {
@@ -14,3 +10,5 @@ public class Helloworld {
 	}
 }
 ```
+
+* 이클립스는 ctrl + space로 조금 더 쉽게 타이핑이 가능하다!
